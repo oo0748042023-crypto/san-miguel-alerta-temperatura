@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Alerta Temprana de Olas de Calor</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema de Alerta Temprana de Olas de Calor</h1>
+    <h2>Machine Learning para San Miguel, El Salvador</h2>
+  </header>
+
+  <main>
+    <section id="graficas">
+      <h3>📈 Gráficas Climáticas</h3>
+      <canvas id="graficaTemperaturas"></canvas>
+      <canvas id="graficaPromedio"></canvas>
+      <canvas id="graficaPrediccion"></canvas>
+    </section>
+
+    <section id="mapa">
+      <h3>🔥 Mapa de Calor Climático</h3>
+      <div id="heatmap"></div>
+    </section>
+
+    <section id="alertas">
+      <h3>⚠️ Alertas Detectadas</h3>
+      <ul id="listaAlertas"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto académico - San Miguel, El Salvador</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
